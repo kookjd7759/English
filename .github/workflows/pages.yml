@@ -20,7 +20,7 @@ jobs:
         with:
           node-version: 24
       - uses: actions/configure-pages@v5
-      - run: node build.mjs
+      - run: node Vocabulary/build.mjs
       - uses: actions/upload-pages-artifact@v5
         with:
           path: _site

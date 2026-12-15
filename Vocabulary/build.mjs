@@ -3,7 +3,7 @@ import { cp, mkdir, readdir, readFile, writeFile } from 'node:fs/promises';
 
 const root = new URL('./', import.meta.url);
 const words = new URL('words/', root);
-const output = new URL('_site/', root);
+const output = new URL('../_site/', root);
 const collator = new Intl.Collator('ko', { numeric: true });
 
 function clean(value) {
