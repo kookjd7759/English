@@ -2,7 +2,7 @@
 
 공부하고 싶은 주제를 골라, 서로 관련 있는 영어 단어를 함께 익히는 단어장입니다. 한국어 뜻을 보고 영어 단어를 떠올린 뒤, 미국식과 영국식 발음을 들어 보세요.
 
-[![영어 단어장 열기](./assets/open-study.svg)](https://kookjd7759.github.io/English_word/study/)
+[![영어 단어장 열기](./assets/open-study.svg)](https://kookjd7759.github.io/English/study/)
 
 ## 이렇게 공부해 보세요
 
